@@ -1,0 +1,34 @@
+# Python virtual environments
+airquality_env/
+venv/
+.venv/
+env/
+
+# Python generated files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Local backup files
+*.backup
+*.bak
+app.py.before_*
+Untitled_backup_before_rename.ipynb
+notebooks/*_before_*.ipynb
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+*.tmp
